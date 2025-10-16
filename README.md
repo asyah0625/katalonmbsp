@@ -1,0 +1,2 @@
+# katalonmbsp
+Automation test script 
